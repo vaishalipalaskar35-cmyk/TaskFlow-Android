@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow",
+  "description": "Modern task management app with dark monochrome black and white theme, home calendar, and progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
